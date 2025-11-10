@@ -6,4 +6,4 @@
 	url = ../OpenROAD.git
 [submodule "tools/yosys-slang"]
 	path = tools/yosys-slang
-	url = https://github.com/povik/yosys-slang.git
+	url = https://github.com/ebrevdo/yosys-slang
